@@ -12,20 +12,22 @@ h1 {color:#ffd166 !important; font-size:2.4rem !important;}
 h2,h3 {color:#a8dadc !important;}
 [data-testid="stMetric"] {background:rgba(255,255,255,.08); padding:18px; border-radius:16px; border:1px solid rgba(255,209,102,.35); box-shadow:0 4px 18px rgba(0,0,0,.35);}
 [data-testid="stSidebar"] {background:#0b1d2a;}
-[data-testid="stSidebar"] * {color:#ffffff !important;}
+[data-testid="stSidebar"] label, [data-testid="stSidebar"] p {color:#ffffff !important;}
 [data-testid="stSidebar"] [data-baseweb="select"] * {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 [data-testid="stSidebar"] input {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 div[data-baseweb="select"] > div {background:#ffffff !important; color:#111111 !important;}
 div[data-baseweb="select"] span {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 div[data-baseweb="popover"] *, ul[role="listbox"] *, li[role="option"] * {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 li[role="option"] {background:#ffffff !important; color:#111111 !important;}
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {background:#ffffff !important;}
+[data-testid="stSelectbox"] div[data-baseweb="select"] * {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 [data-baseweb="menu"], [data-baseweb="menu"] *, [data-baseweb="popover"], [data-baseweb="popover"] * {background-color:#ffffff !important; color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 [data-baseweb="menu"] li:hover {background:#ffe8a3 !important;}
 [data-testid="stMetricDelta"], [data-testid="stMetricDelta"] * {color:#111111 !important; font-weight:700 !important;}
 [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {color:#ffd166 !important; font-weight:700 !important;}
 [data-testid="stMetricValue"], [data-testid="stMetricValue"] * {color:#ffffff !important; font-weight:800 !important;}
 .stTabs [data-baseweb="tab"], .stTabs [data-baseweb="tab"] * {color:#ffffff !important;}
-p, span, label, div {color:#f1faee;}
+
 [data-testid="stCaptionContainer"] * {color:#d8f3dc !important;}
 .stTabs [data-baseweb="tab"] {font-size:1.05rem; font-weight:600;}
 </style>
