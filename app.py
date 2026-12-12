@@ -18,7 +18,9 @@ h2,h3 {color:#a8dadc !important;}
 div[data-baseweb="select"] > div {background:#ffffff !important; color:#111111 !important;}
 div[data-baseweb="select"] span {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 div[data-baseweb="popover"] *, ul[role="listbox"] *, li[role="option"] * {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
-li[role="option"] {background:#ffffff !important;}
+li[role="option"] {background:#ffffff !important; color:#111111 !important;}
+[data-baseweb="menu"], [data-baseweb="menu"] *, [data-baseweb="popover"], [data-baseweb="popover"] * {background-color:#ffffff !important; color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
+[data-baseweb="menu"] li:hover {background:#ffe8a3 !important;}
 [data-testid="stMetricDelta"], [data-testid="stMetricDelta"] * {color:#111111 !important; font-weight:700 !important;}
 [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {color:#ffd166 !important; font-weight:700 !important;}
 [data-testid="stMetricValue"], [data-testid="stMetricValue"] * {color:#ffffff !important; font-weight:800 !important;}
