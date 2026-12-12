@@ -17,6 +17,8 @@ h2,h3 {color:#a8dadc !important;}
 [data-testid="stSidebar"] input {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
 div[data-baseweb="select"] > div {background:#ffffff !important; color:#111111 !important;}
 div[data-baseweb="select"] span {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
+div[data-baseweb="popover"] *, ul[role="listbox"] *, li[role="option"] * {color:#111111 !important; -webkit-text-fill-color:#111111 !important;}
+li[role="option"] {background:#ffffff !important;}
 [data-testid="stMetricDelta"], [data-testid="stMetricDelta"] * {color:#111111 !important; font-weight:700 !important;}
 [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {color:#ffd166 !important; font-weight:700 !important;}
 [data-testid="stMetricValue"], [data-testid="stMetricValue"] * {color:#ffffff !important; font-weight:800 !important;}
@@ -30,9 +32,9 @@ p, span, label, div {color:#f1faee;}
 def style(fig, title, x=None, y=None):
     fig.update_layout(title=title, xaxis_title=x, yaxis_title=y, template="plotly_dark",
                       paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(255,255,255,0.04)",
-                      font=dict(size=13), margin=dict(l=40,r=20,t=55,b=40), hovermode="x unified")
-    fig.update_xaxes(showgrid=True, gridcolor="rgba(255,255,255,.12)")
-    fig.update_yaxes(showgrid=True, gridcolor="rgba(255,255,255,.12)")
+                      font=dict(size=13,color="#ffffff"), title_font=dict(color="#ffd166",size=16), margin=dict(l=40,r=20,t=55,b=40), hovermode="x unified")
+    fig.update_xaxes(showgrid=True, gridcolor="rgba(255,255,255,.25)", color="#ffffff", tickfont=dict(color="#ffffff"), title_font=dict(color="#ffffff"))
+    fig.update_yaxes(showgrid=True, gridcolor="rgba(255,255,255,.25)", color="#ffffff", tickfont=dict(color="#ffffff"), title_font=dict(color="#ffffff"))
     return fig
 
 @st.cache_data
